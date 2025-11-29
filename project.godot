@@ -1,0 +1,34 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="EL PROYECTO SINGAPUR"
+run/main_scene="uid://c6gar61f6b8h6"
+config/features=PackedStringArray("4.4", "GL Compatibility")
+config/icon="res://images/icon.svg"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/godot_super-wakatime/plugin.cfg")
+
+[layer_names]
+
+2d_render/layer_1="ambiente"
+3d_render/layer_1="ambiente"
+2d_render/layer_2="player"
+3d_render/layer_2="personaje"
+2d_render/layer_3="props"
+3d_render/layer_3="props"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"

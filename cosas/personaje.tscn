@@ -1,0 +1,23 @@
+[gd_scene load_steps=4 format=3 uid="uid://b0dqp05da7ebx"]
+
+[ext_resource type="Script" uid="uid://b3wti8ws1metj" path="res://cosas/personaje.gd" id="1_ltgau"]
+[ext_resource type="Texture2D" uid="uid://bef4mc2qhk3qv" path="res://images/icon.svg" id="2_yppqc"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gj0cs"]
+size = Vector2(127, 128)
+
+[node name="CharacterBody2D" type="CharacterBody2D"]
+position = Vector2(286, 266)
+collision_layer = 2
+collision_mask = 3
+script = ExtResource("1_ltgau")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(-2, 0)
+texture = ExtResource("2_yppqc")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -4)
+shape = SubResource("RectangleShape2D_gj0cs")
+
+[node name="Camera2D" type="Camera2D" parent="."]

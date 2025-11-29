@@ -1,0 +1,67 @@
+[gd_scene load_steps=4 format=3 uid="uid://c6gar61f6b8h6"]
+
+[ext_resource type="PackedScene" uid="uid://b4qrbwtrmbqte" path="res://cosas/piso.tscn" id="1_y3ok7"]
+[ext_resource type="PackedScene" uid="uid://b0dqp05da7ebx" path="res://cosas/personaje.tscn" id="2_frcwb"]
+[ext_resource type="PackedScene" uid="uid://2lt6mfi1aqab" path="res://test/pelota.tscn" id="4_frcwb"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="StaticBody2D2" parent="." instance=ExtResource("1_y3ok7")]
+position = Vector2(93, -12)
+
+[node name="StaticBody2D3" parent="." instance=ExtResource("1_y3ok7")]
+position = Vector2(221, -12)
+
+[node name="StaticBody2D4" parent="." instance=ExtResource("1_y3ok7")]
+position = Vector2(-163, -12)
+
+[node name="StaticBody2D5" parent="." instance=ExtResource("1_y3ok7")]
+position = Vector2(-34, -12)
+
+[node name="StaticBody2D6" parent="." instance=ExtResource("1_y3ok7")]
+position = Vector2(-292, -12)
+
+[node name="StaticBody2D7" parent="." instance=ExtResource("1_y3ok7")]
+position = Vector2(-421, -12)
+
+[node name="StaticBody2D8" parent="." instance=ExtResource("1_y3ok7")]
+position = Vector2(-552, -12)
+
+[node name="StaticBody2D9" parent="." instance=ExtResource("1_y3ok7")]
+position = Vector2(352, -12)
+
+[node name="StaticBody2D10" parent="." instance=ExtResource("1_y3ok7")]
+position = Vector2(354, -139)
+
+[node name="StaticBody2D11" parent="." instance=ExtResource("1_y3ok7")]
+position = Vector2(642, -318)
+
+[node name="StaticBody2D12" parent="." instance=ExtResource("1_y3ok7")]
+position = Vector2(229, -511)
+
+[node name="CharacterBody2D" parent="." instance=ExtResource("2_frcwb")]
+position = Vector2(-1, -462)
+
+[node name="RigidBody2D" parent="." instance=ExtResource("4_frcwb")]
+position = Vector2(-460, -391)
+
+[node name="RigidBody2D2" parent="." instance=ExtResource("4_frcwb")]
+position = Vector2(-462, -302)
+
+[node name="RigidBody2D3" parent="." instance=ExtResource("4_frcwb")]
+position = Vector2(-462, -208)
+
+[node name="StaticBody2D13" parent="." instance=ExtResource("1_y3ok7")]
+position = Vector2(-679, -12)
+
+[node name="StaticBody2D14" parent="." instance=ExtResource("1_y3ok7")]
+position = Vector2(-806, -12)
+
+[node name="StaticBody2D15" parent="." instance=ExtResource("1_y3ok7")]
+position = Vector2(-935, -12)
+
+[node name="StaticBody2D16" parent="." instance=ExtResource("1_y3ok7")]
+position = Vector2(-1064, -12)
+
+[node name="StaticBody2D17" parent="." instance=ExtResource("1_y3ok7")]
+position = Vector2(-1192, -12)
